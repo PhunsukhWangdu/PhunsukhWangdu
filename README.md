@@ -18,6 +18,12 @@
 
 [Try the correction →](https://phunsukhwangdu.github.io/sidelight/sketch/)　·　[Install Sketch](https://github.com/PhunsukhWangdu/sidelight/tree/main/examples/sketch#install)　·　[中文演示](https://phunsukhwangdu.github.io/sidelight/sketch/#zh-CN/radar)
 
+### [Primer](https://phunsukhwangdu.github.io/sidelight/primer/) · Sidelight
+
+**Your inbox freezes. Could tapping again undo the first tap?** Primer turns a dense definition into an article for newcomers. Try two buttons on the same unread message. Can you solve the volume puzzle on your own?
+
+[Try the buttons →](https://phunsukhwangdu.github.io/sidelight/primer/)　·　[Install Primer](https://github.com/PhunsukhWangdu/sidelight/tree/main/examples/primer#install)　·　[中文演示](https://phunsukhwangdu.github.io/sidelight/primer/zh-CN.html)
+
 ### [Keeper](https://github.com/PhunsukhWangdu/keeper) · Code review
 
 A deleted function call can hide the rule it used to enforce. Keeper follows references across both versions of a change to bring relevant, untouched code into review.
