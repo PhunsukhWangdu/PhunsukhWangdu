@@ -12,6 +12,12 @@
 
 [Explore the example →](https://phunsukhwangdu.github.io/sidelight/weave/)　·　[Install Weave](https://github.com/PhunsukhWangdu/sidelight/tree/main/docs/weave#install)　·　[中文演示](https://phunsukhwangdu.github.io/sidelight/weave/zh-CN.html)
 
+### [Sketch](https://phunsukhwangdu.github.io/sidelight/sketch/) · Sidelight
+
+**Too much text. Where’s the decision?** Two out of 200 exports failed. Should the rollout pause? Sketch turns the answer into one numbered diagram. Change ③ from “above 1%” to “at least 1%” and the decision flips.
+
+[Try the correction →](https://phunsukhwangdu.github.io/sidelight/sketch/)　·　[Install Sketch](https://github.com/PhunsukhWangdu/sidelight/tree/main/examples/sketch#install)　·　[中文演示](https://phunsukhwangdu.github.io/sidelight/sketch/#zh-CN/radar)
+
 ### [Keeper](https://github.com/PhunsukhWangdu/keeper) · Code review
 
 A deleted function call can hide the rule it used to enforce. Keeper follows references across both versions of a change to bring relevant, untouched code into review.
