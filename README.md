@@ -8,9 +8,9 @@
 
 ### [Weave](https://phunsukhwangdu.github.io/sidelight/weave/) · Sidelight
 
-**Turn scattered notes into an article you can check.** One note says “207 extra tokens.” Did that happen on every turn? Follow the number back to the test, then find the caveat that went missing in an edit.
+**Turn scattered notes into an article.** Paste a message into Codex today and add what you learned tomorrow. Tell Weave who you’re writing for when you’re ready for a draft. You can pick up the same topic in a new chat and revise just one paragraph.
 
-[Explore the example →](https://phunsukhwangdu.github.io/sidelight/weave/)　·　[Install Weave](https://github.com/PhunsukhWangdu/sidelight/tree/main/docs/weave#install)　·　[中文演示](https://phunsukhwangdu.github.io/sidelight/weave/zh-CN.html)
+[See three notes become a guide for parents →](https://phunsukhwangdu.github.io/sidelight/weave/)　·　[Install Weave](https://github.com/PhunsukhWangdu/sidelight/tree/main/docs/weave#install)　·　[中文演示](https://phunsukhwangdu.github.io/sidelight/weave/zh-CN.html)
 
 ### [Sketch](https://phunsukhwangdu.github.io/sidelight/sketch/) · Sidelight
 
