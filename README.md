@@ -1,6 +1,6 @@
 ![PhunsukhWangdu · Tools for coding, learning and writing](assets/header.svg)
 
-### [Sidelight](https://github.com/PhunsukhWangdu/sidelight) · Skills for Codex
+### [Sidelight](https://github.com/PhunsukhWangdu/sidelight) · Skills for Your Agent
 
 **Two people like a post at the same time. Why might only one like count?** [Step through the two writes](https://phunsukhwangdu.github.io/sidelight/trace/likes-en.html) and predict the result before the second save.
 
